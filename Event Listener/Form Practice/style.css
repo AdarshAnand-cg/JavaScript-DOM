@@ -1,12 +1,60 @@
 #form{
     border: 5px groove orangered;
     background-color: orangered;
+    display: flex;
+    height: 60vh;
+    width: fit-content;
+    padding: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    border-radius: 5px;
+    /* width: 50vw; */
+    box-shadow: -2px -2px 10px white;
 }
 fieldset{
     border: 5px ridge orange;
     margin: 5px;
+    height: 50vh;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 2px 2px 10px black;
     background-image: repeating-linear-gradient(orange,yellow);
 }
 legend{
-    border: 5px ridge ;
+    border: 3px ridge black;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    font-family: algerian;
+    font-size: larger;
+    padding: 5px;
+}
+
+label{
+    font-size: 16px;
+    font-size: larger;
+}
+input{
+    border-radius: 8px;
+    padding: 5px;
+    border: solid 1px;
+}
+body{
+    display: flex;
+    align-items: center;
+    background-image: radial-gradient(gray,black);
+    justify-content: center;
+    height: 100vh;
+}
+#submit{
+    padding: 7px 12px;
+    /* display: flex; */
+    background-color: aqua;
+    font-family: Algerian;
+    font-size: medium;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-left: 40%;
+
 }
