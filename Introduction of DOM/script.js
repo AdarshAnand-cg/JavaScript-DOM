@@ -1,9 +1,14 @@
 const button = document.getElementById("btn1")
+const para = document.getElementsByClassName("para")
+console.log(para)
 console.log(button)
-button.innerHTML = "Hello"
-
-const button2 = document.getElementById("btn2").onclick= button2.innerHTML = "Pressed"
- console.log(button2)
- 
-
-
+button.addEventListener("click",function(){
+    const colorSelection = prompt("Enter Any Color:-")
+    if (colorSelection){
+        button.innerHTML ="Clicked" 
+    document.body.style.backgroundColor=colorSelection
+    }else{
+        button.innerHTML ="Clicked" 
+    }
+    
+})
