@@ -34,3 +34,17 @@ body{
     color: white;
     display: flex;
 }
+#changeB{
+    color: white;
+    padding: 7px 14px;
+    border-radius: 10px;
+    background-color:rgb(0, 123, 255);
+    font-family: algerian;
+    font-weight: lighter;
+    font-size: larger;
+    text-transform:uppercase;
+}
+#changeB:hover{
+    background-color: rgb(15, 191, 222);
+    color: crimson;
+}
