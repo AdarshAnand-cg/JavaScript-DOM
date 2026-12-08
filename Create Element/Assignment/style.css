@@ -1,0 +1,70 @@
+
+body{
+    padding-left: 16px;
+    font-family: Arial, sans-serif;
+    background-image: linear-gradient(rgb(167, 187, 186),gray);
+    border: 8px white double;
+
+}
+button{
+    padding: 8px 12px;
+    background-color: orangered;
+    border: 0px solid black;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight:550;
+    cursor: pointer;
+}
+
+h1 {
+    text-align: center;
+    color: orangered;
+    border: 8px white double;
+    display: flex;
+    justify-content: center;
+    padding: 8px 10px;
+}
+
+h2 {
+    color: #333;
+    margin-top: 30px;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+    color: black;
+}
+
+#box3, #box6 {
+    background-color: lightorangered;
+    padding: 20px;
+    margin: 10px 0;
+    width: 200px;
+    text-align: center;
+}
+
+#box6 {
+    background-color: orange;
+}
+
+#number7 {
+    font-size: 30px;
+    border: 7px orangered solid;
+    border-radius: 5px;
+    width: 220px;
+    text-align: center;
+}
+
+#list10 li {
+    margin: 10px;
+}
+
+.dark {
+    background-color: #222;
+    color: white;
+}
+
+.dark h2 {
+    color: white;
+}
