@@ -1,0 +1,51 @@
+body{
+    background-color: gray;
+}
+.cell{
+    border: 1px solid white;
+    width: 200px;height: 200px;
+}
+.board{
+    display: flex;
+    flex-wrap: wrap;
+    width: 700px;
+}
+#box1,#box4,#box7{
+    border-left: none;
+    border-color: white;
+}
+#box1,#box2, #box3{
+    border-top: none;
+    border-color: white;
+}
+#box3,#box6, #box9{
+    border-right: none;
+    border-color: white;
+}
+#box7,#box8,#box9{
+    border-bottom: none;
+    border-color: white;
+}
+
+
+div div div{
+    display: flex;
+    position: relative; left: 30vw;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    
+}
+#status{
+    font-size: 60px;
+    font-family:jokerman;
+    display: flex;
+    position: absolute;
+    background-image: repeating-linear-gradient(orangered,white,green);
+    color: blue    
+}
+#win{
+    font-family: Algerian;
+    font-size: 60px;
+    color: white;
+}
