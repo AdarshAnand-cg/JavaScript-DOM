@@ -1,0 +1,10 @@
+div{
+    font-size: 30px;
+    font-family: Algerian;
+    text-decoration:underline;
+    display: flex;
+}
+button:hover{
+    scale: 1.4;
+    margin-left: 400px;
+}
