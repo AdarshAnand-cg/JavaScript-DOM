@@ -1,8 +1,11 @@
+*{
+    padding: 0px; margin: 0px;
+}
 body{
     background-color: gray;
 }
 .cell{
-    border: 1px solid white;
+    border: 2px solid black;
     width: 200px;height: 200px;
 }
 .board{
@@ -12,40 +15,49 @@ body{
 }
 #box1,#box4,#box7{
     border-left: none;
-    border-color: white;
+    border-color: black;
 }
 #box1,#box2, #box3{
     border-top: none;
-    border-color: white;
+    border-color: black;
 }
 #box3,#box6, #box9{
     border-right: none;
-    border-color: white;
+    border-color: black;
 }
 #box7,#box8,#box9{
     border-bottom: none;
-    border-color: white;
+    border-color: black;
 }
-
+.board{
+    display: flex;
+    margin: auto;
+    margin-top: 20px;
+    justify-content: center; align-items: center;
+}
 
 div div div{
     display: flex;
-    position: relative; left: 30vw;
     justify-content: center;
     align-items: center;
     font-size: 100px;
+    color: white;
     
 }
 #status{
-    font-size: 60px;
-    font-family:jokerman;
+    font-size: 40px;
+    padding: 5px 10px;
     display: flex;
-    position: absolute;
-    background-image: repeating-linear-gradient(orangered,white,green);
-    color: blue    
+    color: blue;
+    border: 2px white solid;
+    border-radius: 10px;
+    width: 600px;
+    justify-content: center;
+    margin: auto;   
 }
 #win{
     font-family: Algerian;
     font-size: 60px;
     color: white;
 }
+
