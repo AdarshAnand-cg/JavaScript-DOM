@@ -11,8 +11,9 @@ let box7 = document.getElementById("box7");
 let box8 = document.getElementById("box8");
 let box9 = document.getElementById("box9")
 let status = document.getElementById("status")
-let id = document.getElementById("win")
+let win = document.getElementById("win")
 
+let gameOver = false
 
 let boxes = [box1,box2,box3,box4,box5,box6,box7,box8,box9]
 const winLines = [
@@ -31,26 +32,19 @@ function checkWinner(){
         const [a, b, c] = winLines[i];
         if (a.textContent == b.textContent && b.textContent == c.textContent && a.textContent == c.textContent && a.textContent !== ""){
             status.innerHTML = `${player} Win`,
-            a.style.backgroundColor = "green",
-            b.style.backgroundColor = "green",
-            c.style.backgroundColor = "green",
-            id.innerHTML = `Game Over`
-            gameOver = false
-            if (id.innerHTML == `Game Over`){
-              document.body.style.backgroundColor = "khaki",
-              // boards.style.display = "none"
-              box1.innerHTML = ""
-              box2.innerHTML = ""
-              box3.innerHTML = ""
-              box4.innerHTML = ""
-              box5.innerHTML = ""
-              box6.innerHTML = ""
-              box7.innerHTML = ""
-              box8.innerHTML = ""
-              box9.innerHTML = ""
-              break
-              
-            }
+            a.style.color = "green",
+            b.style.color = "green",
+            c.style.color = "green",
+            a.style.textShadow = "2px 2px 1px black",
+            b.style.textShadow = "2px 2px 1px black",
+            c.style.textShadow = "2px 2px 1px black",
+            gameOver = true
+            console.log(gameOver)
+            // if (status.innerHTML == `Game Over`){
+            //   document.body.style.backgroundColor = "khaki",
+            //   boards.style.display = "none";
+            //   status.innerHTML = `Game Over`
+            // }
         
         }   
     }
@@ -58,20 +52,26 @@ function checkWinner(){
 
 for (let i = 0; i < cells.length; i++) {
   cells[i].addEventListener("click", function () {
-    if (this.innerHTML !== "") return;
-    count += 1;
-    if (count % 2 !== 0) {
-      this.innerHTML = "X";
-      document.body.style.backgroundColor = "Orangered"
-      status.innerHTML = "Player O's Turn";
-      player = "Player X";
-      checkWinner()
-    }else {
-      this.innerHTML = "O";
-      document.body.style.backgroundColor = "green"
-      status.innerHTML = "Player X's Turn";
-      player = "Player O";
-      checkWinner()
+    if (gameOver) {
+    } else {
+      if (this.innerHTML !== "") return;
+      count += 1;
+      if (count % 2 !== 0) {
+        this.innerHTML = "X";
+        document.body.style.backgroundImage = "linear-gradient(to left, #09203f 0%, #537895 100%)"
+        status.innerHTML = "Player O's Turn";
+        player = "Player X";
+        checkWinner()
+      }else {
+        this.innerHTML = "O";
+        document.body.style.backgroundImage = "linear-gradient(to right, #09203f 0%, #537895 100%)"
+        status.innerHTML = "Player X's Turn";
+        player = "Player O";
+        checkWinner()
+      }
+      if (i == cells.length-1){
+        status.innerHTML = `Game Over`
+      }
     }
   });
 }
